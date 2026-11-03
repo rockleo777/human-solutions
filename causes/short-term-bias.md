@@ -1,0 +1,13 @@
+# Short-term Bias
+
+The tendency to prioritize immediate rewards over long-term outcomes.
+
+## Why it matters
+
+- Useful for survival in uncertain environments.
+- Can undermine planning and prevention.
+
+## When it becomes harmful
+
+- When leaders are rewarded for short-term wins.
+- When long-term costs are easy to ignore.
