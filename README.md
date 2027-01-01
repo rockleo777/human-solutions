@@ -8,9 +8,9 @@ Most lists of global problems stop at naming them. This project goes two steps f
 
 ## Start here
 
-- **[The World's Most Important Problems](important-problems.md)** — the full index: 48 problems across 10 categories, each with a one-line summary and a link to its page.
-- **[Layered Causes](causal-layers.md)** — the 17 recurring causes behind the social and political problems, from in-group loyalty and short-term bias to coordination failure and power asymmetry.
-- **[Solution Pages](solutions.md)** — five focused interventions, each built around a single high-leverage lever.
+- **[The World's Most Important Problems](important-problems.md)** — the full index of problems, grouped by category, each with a one-line summary and a link to its page.
+- **[Layered Causes](causal-layers.md)** — the recurring causes behind the social and political problems, from in-group loyalty and short-term bias to coordination failure and power asymmetry.
+- **[Solution Pages](solutions.md)** — focused interventions, each built around a single high-leverage lever.
 - **[Cases](cases.md)** — real implementations, successes and failures, with sourced outcomes.
 - **[What You Can Do](actions.md)** — links to the action sections of every deep page.
 
@@ -42,7 +42,7 @@ So every problem page follows the same pattern:
 
 And every solution page is deliberately narrow. "Fix healthcare" is not a plan. "Create rapid surveillance and response capacity before the next outbreak" is. Each one names a single goal, the main lever, concrete policy and institutional actions, the actors who need to move, and the metrics that would show it's working.
 
-Current solution pages:
+Solution pages are indexed in [solutions.md](solutions.md), including:
 
 - [Clean energy transition](solutions/clean-energy-transition.md)
 - [Pandemic preparedness](solutions/pandemic-preparedness.md)
@@ -52,7 +52,7 @@ Current solution pages:
 
 ## Status
 
-Early and growing. The problem map and cause layers are in place; solution pages currently cover five of the 48 problems. Known gaps, roughly in order of value:
+Early and growing. The problem map and cause layers are in place; solution pages cover a growing subset of the problems in the index. Known gaps, roughly in order of value:
 
 1. Solution pages for the remaining problem areas
 2. Stakeholder and responsibility mapping per problem
