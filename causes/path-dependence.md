@@ -40,3 +40,4 @@ Past choices constrain present options and keep old patterns alive.
 - [Education Access and Quality](../problems/justice-culture-knowledge/education-access-and-quality.md)
 - [Poverty and Extreme Inequality](../problems/social-political/poverty-and-extreme-inequality.md)
 - [Job Competition in India](../problems/economic-structural/unemployment-and-future-of-work/india.md)
+- [Minimum Wage vs Living Costs](../problems/economic-structural/minimum-wage-and-living-costs.md)

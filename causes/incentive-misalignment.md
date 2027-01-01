@@ -58,3 +58,4 @@ People or institutions are rewarded for behavior that produces bad outcomes.
 - [Space Debris and Orbital Sustainability](../problems/technology-existential-risk/space-debris-and-orbital-sustainability.md)
 - [Synthetic Biology and Gene Editing Governance](../problems/technology-existential-risk/synthetic-biology-and-gene-editing-governance.md)
 - [Job Competition in India](../problems/economic-structural/unemployment-and-future-of-work/india.md)
+- [Minimum Wage vs Living Costs](../problems/economic-structural/minimum-wage-and-living-costs.md)

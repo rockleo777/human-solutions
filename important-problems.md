@@ -41,6 +41,7 @@ Below are focused pages for each Social & Political problem (lightweight summari
 - [Layered Causes of Social & Political Problems](causal-layers.md)
 
 - [Poverty and Extreme Inequality](problems/social-political/poverty-and-extreme-inequality.md)
+- [Minimum Wage vs Living Costs](problems/economic-structural/minimum-wage-and-living-costs.md)
 - [Governance and Corruption](problems/social-political/governance-and-corruption.md)
 - [Human Rights Abuses](problems/social-political/human-rights-abuses.md)
 - [Authoritarianism and Democratic Erosion](problems/social-political/authoritarianism-and-democratic-erosion.md)

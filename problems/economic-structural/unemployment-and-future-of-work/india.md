@@ -63,3 +63,7 @@ Donations to apprenticeship, women's employment, and labour-rights organizations
 - Candidates-per-vacancy compilation from official recruitment data, linked above.
 
 *Related: [Unemployment and Future-of-Work Disruption](index.md) · [Education Access and Quality](../../justice-culture-knowledge/education-access-and-quality.md) · [Poverty and Extreme Inequality](../../social-political/poverty-and-extreme-inequality.md)*
+
+## Linked from
+
+- [Minimum Wage vs Living Costs](../minimum-wage-and-living-costs.md)

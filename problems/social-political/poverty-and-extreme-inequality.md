@@ -30,3 +30,4 @@ Next steps
 ## Linked from
 
 - [Job Competition in India](../economic-structural/unemployment-and-future-of-work/india.md)
+- [Minimum Wage vs Living Costs](../economic-structural/minimum-wage-and-living-costs.md)
