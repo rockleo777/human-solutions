@@ -34,3 +34,8 @@ Scale. Small, targeted upzonings mostly raise the value of the few upzoned lots;
 - [Housing Affordability in Canada](../problems/economic-structural/housing-affordability/canada.md)
 - [Edmonton blanket rezoning](edmonton-blanket-rezoning.md) — same mechanism, Canadian context, political fragility
 - [Coordination failure](../causes/coordination-failure.md), [Institutions and incentives](../causes/institutions-and-incentives.md)
+
+## Linked from
+
+- [Path Dependence](../causes/path-dependence.md)
+- [Public Transit in the United States](../problems/economic-structural/public-transit/united-states.md)

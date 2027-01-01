@@ -33,3 +33,8 @@ Heavy reliance on coal, oil, and gas for energy and transport.
 
 - Identify the sectors where transition can happen fastest.
 
+## Linked from
+
+- [Air Pollution](../environmental/air-pollution.md)
+- [Climate Change](../environmental/climate-change.md)
+- [Ocean Acidification](../environmental/ocean-acidification.md)

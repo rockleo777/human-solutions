@@ -27,3 +27,8 @@ The tendency for leaders and institutions to prioritize immediate gains over lon
 ## Next steps
 
 - Identify where short-term incentives most block action.
+
+## Linked from
+
+- [Sustainable Energy Transition](../energy-resources/sustainable-energy-transition.md)
+- [Climate Change](../environmental/climate-change.md)

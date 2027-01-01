@@ -22,3 +22,20 @@ Past choices constrain present options and keep old patterns alive.
 ## Countermeasures that have worked
 - Change the default rules broadly rather than case by case ([Auckland upzoning](../cases/auckland-upzoning.md), [Edmonton](../cases/edmonton-blanket-rezoning.md)).
 - Redesign within existing resources instead of waiting for new infrastructure ([Houston bus redesign](../cases/houston-bus-redesign.md)).
+
+## Linked from
+
+- [Housing Affordability and Urban Planning](../problems/economic-structural/housing-affordability/index.md)
+- [Infrastructure Resilience](../problems/economic-structural/infrastructure-resilience.md)
+- [Unemployment and Future-of-Work Disruption](../problems/economic-structural/unemployment-and-future-of-work-disruption.md)
+- [Fossil Fuel Dependence](../problems/energy-resources/fossil-fuel-dependence.md)
+- [Resource Scarcity and Critical Minerals](../problems/energy-resources/resource-scarcity-and-critical-minerals.md)
+- [Biodiversity Loss](../problems/environmental/biodiversity-loss.md)
+- [Climate Change](../problems/environmental/climate-change.md)
+- [Deforestation](../problems/environmental/deforestation.md)
+- [Plastic and Chemical Pollution](../problems/environmental/plastic-and-chemical-pollution.md)
+- [Soil Degradation and Desertification](../problems/environmental/soil-degradation-and-desertification.md)
+- [Sustainable Agriculture](../problems/food-agriculture/sustainable-agriculture.md)
+- [Inequitable Technology Access](../problems/implementation-challenges/inequitable-technology-access.md)
+- [Education Access and Quality](../problems/justice-culture-knowledge/education-access-and-quality.md)
+- [Poverty and Extreme Inequality](../problems/social-political/poverty-and-extreme-inequality.md)

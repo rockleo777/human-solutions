@@ -33,3 +33,6 @@ Harmful contamination of the air people breathe.
 
 - Identify the largest urban and industrial pollution sources.
 
+## Linked from
+
+- [Public Transit](../economic-structural/public-transit/index.md)

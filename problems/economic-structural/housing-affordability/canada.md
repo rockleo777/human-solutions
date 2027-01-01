@@ -77,3 +77,9 @@ Donations to housing charities (shelters, supportive housing) help people now an
 - Demographia International Housing Affordability Report (2026)
 
 Full links are inline above. Figures as of Dec 2026; re-check before reusing.
+
+## Linked from
+
+- [Incentive Misalignment](../../../causes/incentive-misalignment.md)
+- [Public Transit in the United States](../public-transit/united-states.md)
+- [Clean Energy Transition](../../../solutions/clean-energy-transition.md)

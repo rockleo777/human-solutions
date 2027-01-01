@@ -11,3 +11,7 @@ The drive to gain respect, rank, and recognition.
 
 - When power is more rewarding than service.
 - When public attention becomes a scarce prize.
+
+## Linked from
+
+- [Social Fragmentation and Polarization](../problems/social-political/social-fragmentation-and-polarization.md)

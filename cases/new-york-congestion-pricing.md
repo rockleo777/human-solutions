@@ -20,3 +20,8 @@ It prices the scarce resource (road space in the densest core) and recycles reve
 ## What transfers / what doesn't
 - **Transfers:** pricing + dedicated transit revenue as a pair; either half alone is weaker. Start with a discounted phase-in rate to build legitimacy.
 - **Doesn't transfer directly:** New York already had the continent's best transit alternative. Pricing driving where no alternative exists is a tax on captivity — sequence service improvements first or simultaneously.
+
+## Linked from
+
+- [Coordination Failure](../causes/coordination-failure.md)
+- [Incentive Misalignment](../causes/incentive-misalignment.md)
