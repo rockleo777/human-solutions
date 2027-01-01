@@ -28,3 +28,7 @@ Ensuring advanced AI systems act in ways that remain beneficial and controllable
 ## Next steps
 
 - Track the highest-risk capabilities and deployment settings.
+
+## Linked from
+
+- [AI Safety and Evaluation](../../solutions/ai-safety-and-evaluation.md)

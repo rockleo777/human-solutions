@@ -8,6 +8,7 @@ These pages are intentionally narrow. Each one focuses on one high-leverage inte
 - [Pandemic preparedness](solutions/pandemic-preparedness.md): Create rapid surveillance, testing, and response capacity before the next outbreak.
 - [Food system resilience](solutions/food-system-resilience.md): Stabilize supply chains and improve nutrition without destroying ecosystems.
 - [Information trust and civic technology](solutions/information-trust-and-civic-technology.md): Improve truth, trust, and decision quality in digital public life.
+- [AI safety and evaluation](solutions/ai-safety-and-evaluation.md): Evaluate frontier systems honestly and scale safeguards with capability.
 - [Democratic governance and rule of law](solutions/democratic-governance-and-rule-of-law.md): Make institutions more accountable, capable, and resilient.
 
 ## How to use these pages

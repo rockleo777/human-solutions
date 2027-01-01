@@ -28,3 +28,7 @@ The use of digital systems to disrupt, steal, or manipulate.
 ## Next steps
 
 - Identify the most exposed critical infrastructure sectors.
+
+## Linked from
+
+- [AI Safety and Evaluation](../../solutions/ai-safety-and-evaluation.md)
