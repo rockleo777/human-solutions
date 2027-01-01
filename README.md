@@ -53,6 +53,9 @@ Early and growing. The problem map and cause layers are in place; solution pages
 
 ## Contributing
 
+Read [GUIDELINES.md](GUIDELINES.md) first — evidence, honesty, and usefulness standards, page templates, and the review checklist.
+
+
 Contributions that keep the structure intact are welcome:
 
 - **New solution page?** Follow the pattern in [`solutions.md`](solutions.md): one goal, one lever, concrete actions, actors, metrics, next step. Link it from the relevant problem pages.

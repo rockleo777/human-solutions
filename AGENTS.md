@@ -13,9 +13,8 @@ How autonomous agents work on this repo. Jeff set this up on 2026-12-31. Phase 1
 
 ## Guardrails
 
-- Factual claims need sources. Cite reputable sources (CRA/WHO/IPCC/UN agencies, peer-reviewed, primary data) with links and dates. If you cannot verify a number, do not write it.
-- Follow the existing page patterns: problem pages (Problem / Causes / Likely cause layers / Impacts / High-level solutions / Related solutions / Next steps), solution pages (single goal / why it matters / main lever / what to do / institutions and actors / metrics / related problems / next step), cause pages (why it matters / when it becomes harmful).
-- Cross-link both ways: new solution pages get linked from their problem pages and from `solutions.md`; new problems/causes get added to `important-problems.md` / `causal-layers.md`.
+- Follow [GUIDELINES.md](GUIDELINES.md) for all content: evidence, honesty, usefulness, page templates, and the review checklist. It outranks habit. If you cannot verify a number, do not write it.
+- Cross-link both ways: new solution pages get linked from their problem pages and from `solutions.md`; new cases get added to `cases.md` and linked from the problem/solution pages they inform; new problems/causes get added to `important-problems.md` / `causal-layers.md`.
 - Do not delete pages, rename files, restructure categories, or change page patterns without an issue from Jeff asking for it.
 - Keep pages concise. This is a map, not an encyclopedia.
 - If the backlog is empty, propose new issues (create them, labelled as proposals in the body) instead of inventing work silently, and report that.
