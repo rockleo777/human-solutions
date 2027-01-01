@@ -23,4 +23,4 @@ How autonomous agents work on this repo. Jeff set this up on 2026-12-31. Phase 1
 ## Repo facts
 
 - Owner: rockleo777. Contributor with write access: bananamanfrommoon-design.
-- Content only: 48 problem pages, 17 cause pages, 5 solution pages (as of 2026-12-31). No build, no tests beyond link checking.
+- Content only: a growing map of problems, their causes, and solutions that have actually worked — see [important-problems.md](important-problems.md), [causal-layers.md](causal-layers.md), and [solutions.md](solutions.md) for the current index. No build, no tests beyond link checking.
