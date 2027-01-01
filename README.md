@@ -1,6 +1,8 @@
 # Human Solutions
 
-A map of humanity's most important problems — what they are, why they happen, and where the highest-leverage solutions might be.
+A map of humanity's most important problems — what they are, why they happen, and what you can actually do about them.
+
+A lot of people want to make the world better. They see injustice, hear the news, or face a problem personally — but they don't know what to actually do, and researching it themselves is a project in itself. This repo exists to give them that guidance: evidence-ranked causes, levers that work, real cases, and concrete actions matched to the time, money, skills, and voice they have. Start with [What You Can Do](actions.md).
 
 Most lists of global problems stop at naming them. This project goes two steps further: it traces each problem back through its **layered causes** (human tendencies, learned norms, institutions and incentives, and the direct mechanisms that produce harm), and it pairs problems with **narrow, practical solution pages** — one problem, one lever, one plan.
 
@@ -9,6 +11,8 @@ Most lists of global problems stop at naming them. This project goes two steps f
 - **[The World's Most Important Problems](important-problems.md)** — the full index: 48 problems across 10 categories, each with a one-line summary and a link to its page.
 - **[Layered Causes](causal-layers.md)** — the 17 recurring causes behind the social and political problems, from in-group loyalty and short-term bias to coordination failure and power asymmetry.
 - **[Solution Pages](solutions.md)** — five focused interventions, each built around a single high-leverage lever.
+- **[Cases](cases.md)** — real implementations, successes and failures, with sourced outcomes.
+- **[What You Can Do](actions.md)** — links to the action sections of every deep page.
 
 ## How it's organized
 
@@ -16,7 +20,11 @@ Most lists of global problems stop at naming them. This project goes two steps f
 | --- | --- |
 | [`problems/`](problems/README.md) | One page per problem, grouped by theme: environmental, energy & resources, health, food & agriculture, social & political, security & conflict, economic & structural, technology & existential risk, justice/culture/knowledge, and implementation challenges. |
 | [`causes/`](causal-layers.md) | One page per cause layer — why it matters and when it becomes harmful. Problem pages link to the causes that drive them. |
-| [`solutions/`](solutions.md) | One page per intervention: the single goal, why it matters, the main lever, concrete actions, who needs to act, and how to measure success. |
+| [`solutions/`](solutions.md) | Cross-cutting levers: the single goal, why it matters, the main lever, concrete actions, who needs to act, and how to measure success. |
+| [`cases/`](cases.md) | Real implementations, flat folder named `place-topic.md`: what they did, what happened, why, and what transfers. |
+| [`actions.md`](actions.md) | Just links to the "what you can do" section of each deep page. |
+
+A problem starts as one file; when it earns depth (a country page, a sub-topic), it becomes a folder with `index.md` as the general page and sibling files as deep dives — e.g. [Housing in Canada](problems/economic-structural/housing-affordability/canada.md).
 
 ## The idea behind the structure
 
@@ -62,4 +70,4 @@ Contributions that keep the structure intact are welcome:
 - **New problem or cause?** Add it to the index in [`important-problems.md`](important-problems.md) or [`causal-layers.md`](causal-layers.md), and cross-link it from related pages.
 - **Sharpening an existing page?** Prefer specific mechanisms, numbers, and named actors over general statements. If a claim needs a source, add one.
 
-Keep pages concise. This is a map, not an encyclopedia — the goal is that a reader can go from "what are the big problems?" to "what would actually move this one, and who has to do it?" in a few clicks.
+Thoroughness over brevity: if a topic needs a long page to be honest and useful, write the long page. The goal is that a reader can go from "I want to help" to "here is the effective thing I will do this week" without doing the research themselves.
