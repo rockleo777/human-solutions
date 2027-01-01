@@ -1,18 +1,19 @@
 # Human Solutions
 
-A map of humanity's most important problems — what they are, why they happen, and what you can actually do about them.
+**You want to make the world better. Here's what actually works — and what you can do, starting from the problem you care about.**
 
-A lot of people want to make the world better. They see injustice, hear the news, or face a problem personally — but they don't know what to actually do, and researching it themselves is a project in itself. This repo exists to give them that guidance: evidence-ranked causes, levers that work, real cases, and concrete actions matched to the time, money, skills, and voice they have. Start with [What You Can Do](actions.md).
+A lot of people see injustice, hear the news, or face a problem personally and want to help — but they don't know what to actually do, and researching it themselves is a project in itself. This repo gives them that guidance: concrete actions matched to the voice, time, skills, and money they have, honest about which levers are strong and which are weak.
 
-Most lists of global problems stop at naming them. This project goes two steps further: it traces each problem back through its **layered causes** (human tendencies, learned norms, institutions and incentives, and the direct mechanisms that produce harm), and it pairs problems with **narrow, practical solution pages** — one problem, one lever, one plan.
+Every recommendation is backed by the work underneath it: problems sized with sources, causes ranked by evidence (including the popular explanations, steelmanned), and real cases of what worked, what failed, and what got rolled back. Start with [What You Can Do](actions.md), or pick a deep dive below.
 
 ## Start here
 
-- **[The World's Most Important Problems](important-problems.md)** — the full index: 48 problems across 10 categories, each with a one-line summary and a link to its page.
-- **[Layered Causes](causal-layers.md)** — the 17 recurring causes behind the social and political problems, from in-group loyalty and short-term bias to coordination failure and power asymmetry.
-- **[Solution Pages](solutions.md)** — five focused interventions, each built around a single high-leverage lever.
-- **[Cases](cases.md)** — real implementations, successes and failures, with sourced outcomes.
-- **[What You Can Do](actions.md)** — links to the action sections of every deep page.
+- **[What You Can Do](actions.md)** — action sections from every deep page, split by voice, ongoing time, skills/career, and money.
+- **Deep dives** — [Housing in Canada](problems/economic-structural/housing-affordability/canada.md) · [Public Transit in the US](problems/economic-structural/public-transit/united-states.md) · [Job Competition in India](problems/economic-structural/unemployment-and-future-of-work/india.md)
+- **[Cases](cases.md)** — real implementations, successes and failures, with sourced outcomes: what transfers and what doesn't.
+- **[Solution Pages](solutions.md)** — cross-cutting levers that move many problems at once, each with current baselines and reader actions.
+- **[The World's Most Important Problems](important-problems.md)** — the full index: 48+ problems across 10 categories, the entry point if you know what you care about but not where it lives.
+- **[Layered Causes](causal-layers.md)** — the recurring causes behind the problems, from coordination failure to incentive misalignment, as a diagnostic layer.
 
 ## How it's organized
 
