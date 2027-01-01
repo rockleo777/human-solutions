@@ -33,3 +33,6 @@ Reliable access to learning that builds skills, opportunity, and civic capacity.
 
 - Identify the biggest gaps in access and outcomes.
 
+## Linked from
+
+- [Job Competition in India](../economic-structural/unemployment-and-future-of-work/india.md)

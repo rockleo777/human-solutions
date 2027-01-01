@@ -14,7 +14,7 @@ Systems fail because they lack the ability to plan, enforce, deliver, or adapt.
 
 - [Housing Affordability and Urban Planning](../problems/economic-structural/housing-affordability/index.md)
 - [Infrastructure Resilience](../problems/economic-structural/infrastructure-resilience.md)
-- [Unemployment and Future-of-Work Disruption](../problems/economic-structural/unemployment-and-future-of-work-disruption.md)
+- [Unemployment and Future-of-Work Disruption](../problems/economic-structural/unemployment-and-future-of-work/index.md)
 - [Freshwater Management](../problems/energy-resources/freshwater-management.md)
 - [Sustainable Energy Transition](../problems/energy-resources/sustainable-energy-transition.md)
 - [Air Pollution](../problems/environmental/air-pollution.md)

@@ -31,7 +31,7 @@ People or institutions are rewarded for behavior that produces bad outcomes.
 - [Global Economic Instability](../problems/economic-structural/global-economic-instability.md)
 - [Housing Affordability and Urban Planning](../problems/economic-structural/housing-affordability/index.md)
 - [Infrastructure Resilience](../problems/economic-structural/infrastructure-resilience.md)
-- [Unemployment and Future-of-Work Disruption](../problems/economic-structural/unemployment-and-future-of-work-disruption.md)
+- [Unemployment and Future-of-Work Disruption](../problems/economic-structural/unemployment-and-future-of-work/index.md)
 - [Fossil Fuel Dependence](../problems/energy-resources/fossil-fuel-dependence.md)
 - [Sustainable Energy Transition](../problems/energy-resources/sustainable-energy-transition.md)
 - [Air Pollution](../problems/environmental/air-pollution.md)
@@ -57,3 +57,4 @@ People or institutions are rewarded for behavior that produces bad outcomes.
 - [Biotechnology Misuse and Lab Safety](../problems/technology-existential-risk/biotechnology-misuse-and-lab-safety.md)
 - [Space Debris and Orbital Sustainability](../problems/technology-existential-risk/space-debris-and-orbital-sustainability.md)
 - [Synthetic Biology and Gene Editing Governance](../problems/technology-existential-risk/synthetic-biology-and-gene-editing-governance.md)
+- [Job Competition in India](../problems/economic-structural/unemployment-and-future-of-work/india.md)

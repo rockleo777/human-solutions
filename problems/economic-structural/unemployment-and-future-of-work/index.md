@@ -12,9 +12,9 @@ Job loss and labor-market change from automation, restructuring, and weak demand
 
 ## Likely cause layers
 
-- [Path dependence](../../causes/path-dependence.md)
-- [Incentive misalignment](../../causes/incentive-misalignment.md)
-- [Capacity limits](../../causes/capacity-limits.md)
+- [Path dependence](../../../causes/path-dependence.md)
+- [Incentive misalignment](../../../causes/incentive-misalignment.md)
+- [Capacity limits](../../../causes/capacity-limits.md)
 
 ## Impacts
 
@@ -23,6 +23,10 @@ Job loss and labor-market change from automation, restructuring, and weak demand
 ## High-level solutions
 
 - Retraining, income support, job creation, and labor market reform.
+
+## Deep dives
+
+- [Job Competition in India](india.md) — not mass unemployment, but a scarcity of formal, secure jobs.
 
 ## Next steps
 
