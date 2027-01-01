@@ -8,7 +8,7 @@ How pages in this repo are written and reviewed. The reader is a person who want
 - `causes/` — why problems persist. A reference layer; deep pages explain the relevant causes inline and link here.
 - `solutions/` — levers. Prefer cross-cutting solutions that hit many problems at once over one solution per problem.
 - `cases/` — proof. Real implementations, successes and failures, flat folder named `place-topic.md` (e.g. `edmonton-blanket-rezoning.md`). Grouping happens in index pages, not subfolders.
-- "What you can do" is a section inside deep problem and solution pages, not a separate folder. Actions detached from their evidence lose trust.
+- "What you can do" is the most important part of this project. It lives as a section inside deep problem and solution pages (source of truth, next to the evidence) and root `actions.md` is just links to those sections — one line per deep page, never a copy of the actions themselves, so it stays small and can't drift. (If this becomes a site with filtering by time/money/skills, actions can become structured data then; don't build that machinery early.)
 
 ## Evidence
 
@@ -29,8 +29,10 @@ How pages in this repo are written and reviewed. The reader is a person who want
 ## Usefulness
 
 - Every deep page ends with "What you can do", split by time, money, skills, and voice — and honest about which lever is weak for that problem.
+- Each action states why it works (which cause it attacks), what it costs the reader, and how they would know it is working. Generic advice is what people already cannot act on.
+- Name specific organizations, checked for current activity, with links. Re-check named groups when a page is updated; stale recommendations destroy trust.
 - Write for a smart non-expert who cares. Define jargon or drop it.
-- Keep pages as short as the evidence allows. This is guidance, not an encyclopedia.
+- Thoroughness over brevity. Length is not a constraint; if a topic needs a long page to be honest and useful, write the long page. Cut only what doesn't serve the reader's decision.
 
 ## Page templates
 

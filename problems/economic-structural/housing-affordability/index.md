@@ -12,10 +12,10 @@ The challenge of providing safe, affordable housing in livable cities.
 
 ## Likely cause layers
 
-- [Incentive misalignment](../../causes/incentive-misalignment.md)
-- [Path dependence](../../causes/path-dependence.md)
-- [Power asymmetry](../../causes/power-asymmetry.md)
-- [Capacity limits](../../causes/capacity-limits.md)
+- [Incentive misalignment](../../../causes/incentive-misalignment.md)
+- [Path dependence](../../../causes/path-dependence.md)
+- [Power asymmetry](../../../causes/power-asymmetry.md)
+- [Capacity limits](../../../causes/capacity-limits.md)
 
 ## Impacts
 
@@ -24,6 +24,10 @@ The challenge of providing safe, affordable housing in livable cities.
 ## High-level solutions
 
 - Expand supply, reform zoning, and improve transit and services.
+
+## Deep dives
+
+- [Housing Affordability in Canada](canada.md) — causes ranked by evidence, cases, and what you can do.
 
 ## Next steps
 
