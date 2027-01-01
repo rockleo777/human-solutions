@@ -35,7 +35,7 @@ Independent, well-funded evaluation plus deployment safeguards that scale with m
 
 ## Metrics — where things stand
 
-- **Capability pace:** task time horizons doubling ~every 3.6 months (METR, Nov 2026, wide confidence interval 2.1–4.9 months).
+- **Capability pace:** task time horizons doubling ~every 3.6 months ([METR](https://onthewire.ai/article/daily-update-23-november-2026-metr-says-it-thinks-current-public-evidence-is-ins), Nov 2026, wide confidence interval 2.1–4.9 months).
 - **Adoption:** 700M+ weekly users of leading systems (International AI Safety Report, Feb 2026).
 - **Cyber capability:** an AI agent found 77% of vulnerabilities in real software in one competition (same Report) — unclear whether attackers or defenders gain more.
 - **Governance:** 12 companies with published frontier safety frameworks in 2025; mostly voluntary (same Report).

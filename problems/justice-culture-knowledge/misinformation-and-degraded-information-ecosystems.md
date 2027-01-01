@@ -33,3 +33,6 @@ The spread of false, misleading, or manipulative information.
 
 - Identify the channels where misleading content spreads fastest.
 
+## Linked from
+
+- [AI Safety and Evaluation](../../solutions/ai-safety-and-evaluation.md)
