@@ -71,3 +71,9 @@ Contributions that keep the structure intact are welcome:
 - **Sharpening an existing page?** Prefer specific mechanisms, numbers, and named actors over general statements. If a claim needs a source, add one.
 
 Thoroughness over brevity: if a topic needs a long page to be honest and useful, write the long page. The goal is that a reader can go from "I want to help" to "here is the effective thing I will do this week" without doing the research themselves.
+
+## Licence
+
+Content in this repository is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE): copy, translate, adapt, and build on it, including commercially, with attribution. Code in `tools/` and `.github/` is licensed under the [MIT License](LICENSE-CODE).
+
+By contributing, you agree your contributions are licensed under the same terms.
