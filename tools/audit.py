@@ -99,6 +99,8 @@ for p, t in texts.items():
     parts = p.relative_to(ROOT).parts
     if parts[0] in ("problems", "solutions", "cases") and "http" not in t:
         warnings.append(f"{rel(p)}: no external sources")
+    if "\u2014" in t:
+        errors.append(f"{rel(p)}: contains em dash (style rule: no em dashes)")
 
 print(f"Audited {len(pages)} pages.")
 for e in errors: print(f"ERROR   {e}")

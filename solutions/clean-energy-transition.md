@@ -28,23 +28,23 @@ Build a grid that can deliver low-cost clean power at scale, while steadily reti
 - Private capital and public development banks.
 - Labor, community, and consumer organizations.
 
-## Metrics — where things stand
+## Metrics: where things stand
 
 *As of Dec 2026, global figures:*
 
 - **Low-carbon share of electricity: 42.5% in 2025** (renewables 33.7%, ahead of coal at 33.1% for the first time; nuclear 8.8%). Solar alone reached 9.0%, passing wind. Clean generation growth covered all demand growth in 2025 and fossil generation fell slightly ([Ember yearly electricity data via World Power Monitor](https://worldpowermonitor.com/review/2025/), 2026).
 - **Carbon intensity: 459 gCO2/kWh in 2025**, down from 528 g in 2000 (same source).
 - **Cost: solar PV $44/MWh and onshore wind $33/MWh** global weighted-average LCOE in 2025, down 89% and 71% since 2010; over 690 GW of renewable capacity added in 2025 ([IRENA, Renewable Power Generation Costs 2025](https://www.irena.org/-/media/Files/IRENA/Agency/Presentations/Technology/2026/Oct/IRENAInsights_RPGC2025.pdf)).
-- Still to baseline: grid reliability and household energy burden, which vary too much by country for a single global number — add per-country figures in deep dives.
+- Still to baseline: grid reliability and household energy burden, which vary too much by country for a single global number, add per-country figures in deep dives.
 
 The honest read: generation economics are largely solved; the binding constraints are now transmission, permitting, storage/flexibility, and retiring fossil assets on schedule.
 
 ## What you can do
 
-- **Voice:** support transmission lines, permitting reform, and clean-energy projects in local hearings — the same incumbent-veto dynamic as [housing](../problems/economic-structural/housing-affordability/canada.md) now blocks wires and wind farms.
+- **Voice:** support transmission lines, permitting reform, and clean-energy projects in local hearings: the same incumbent-veto dynamic as [housing](../problems/economic-structural/housing-affordability/canada.md) now blocks wires and wind farms.
 - **Ongoing time:** choose a green tariff or community solar where offered; electrify heating/transport when replacing equipment anyway.
 - **Skills/career:** grid engineering, permitting, and skilled trades are capacity bottlenecks.
-- **Money:** donations to permitting/transmission advocacy; rooftop solar where economics work — but voice on infrastructure usually outleverages personal footprint.
+- **Money:** donations to permitting/transmission advocacy; rooftop solar where economics work: but voice on infrastructure usually outleverages personal footprint.
 
 ## Related problems
 

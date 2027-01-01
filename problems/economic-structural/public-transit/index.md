@@ -1,7 +1,7 @@
 # Public Transit
 
 ## Problem
-Outside a handful of cities, most people in car-dependent countries have no usable public transit. People who depend on it — disproportionately low-income, young, elderly, and disabled — get slow, infrequent, unreliable service, and everyone else is forced into car ownership, with its costs, emissions, and land consumption.
+Outside a handful of cities, most people in car-dependent countries have no usable public transit. People who depend on it, disproportionately low-income, young, elderly, and disabled, get slow, infrequent, unreliable service, and everyone else is forced into car ownership, with its costs, emissions, and land consumption.
 
 ## Causes
 - Land use that bans the density transit needs
@@ -34,6 +34,6 @@ Outside a handful of cities, most people in car-dependent countries have no usab
 - [Public Transit in the United States](united-states.md)
 
 ## Related problems
-- [Housing Affordability](../housing-affordability/index.md) — the same zoning machinery drives both; they are one system
+- [Housing Affordability](../housing-affordability/index.md): the same zoning machinery drives both; they are one system
 - [Air Pollution](../../environmental/air-pollution.md)
 - [Climate Change](../../environmental/climate-change.md)

@@ -1,14 +1,18 @@
 # Content Guidelines
 
-How pages in this repo are written and reviewed. The reader is a person who wants to make the world better and does not know what to actually do. Every page should help them focus their energy on actions that work. These guidelines are what keep the content trustworthy — especially as agents write more of it.
+How pages in this repo are written and reviewed. The reader is a person who wants to make the world better and does not know what to actually do. Every page should help them focus their energy on actions that work. These guidelines are what keep the content trustworthy, especially as agents write more of it.
 
 ## Structure
 
-- `problems/` — what is wrong. A problem starts as one file; when it earns depth (a country page, a sub-topic), it becomes a folder with `index.md` as the general page and sibling files as deep dives.
-- `causes/` — why problems persist. A reference layer; deep pages explain the relevant causes inline and link here.
-- `solutions/` — levers. Prefer cross-cutting solutions that hit many problems at once over one solution per problem.
-- `cases/` — proof. Real implementations, successes and failures, flat folder named `place-topic.md` (e.g. `edmonton-blanket-rezoning.md`). Grouping happens in index pages, not subfolders.
-- "What you can do" is the most important part of this project. It lives as a section inside deep problem and solution pages (source of truth, next to the evidence) and root `actions.md` is just links to those sections — one line per deep page, never a copy of the actions themselves, so it stays small and can't drift. (If this becomes a site with filtering by time/money/skills, actions can become structured data then; don't build that machinery early.)
+- `problems/`: what is wrong. A problem starts as one file; when it earns depth (a country page, a sub-topic), it becomes a folder with `index.md` as the general page and sibling files as deep dives.
+- `causes/`: why problems persist. A reference layer; deep pages explain the relevant causes inline and link here.
+- `solutions/`: levers. Prefer cross-cutting solutions that hit many problems at once over one solution per problem.
+- `cases/`: proof. Real implementations, successes and failures, flat folder named `place-topic.md` (e.g. `edmonton-blanket-rezoning.md`). Grouping happens in index pages, not subfolders.
+- "What you can do" is the most important part of this project. It lives as a section inside deep problem and solution pages (source of truth, next to the evidence) and root `actions.md` is just links to those sections, one line per deep page, never a copy of the actions themselves, so it stays small and can't drift. (If this becomes a site with filtering by time/money/skills, actions can become structured data then; don't build that machinery early.)
+
+## Style
+
+- No em dashes. Use commas, colons, parentheses, or separate sentences. (En dashes in number ranges like 2022-24 are fine; write ranges with a hyphen or en dash, never an em dash.) The audit script enforces this.
 
 ## Evidence
 
@@ -28,7 +32,7 @@ How pages in this repo are written and reviewed. The reader is a person who want
 
 ## Usefulness
 
-- Every deep page ends with "What you can do", split by time, money, skills, and voice — and honest about which lever is weak for that problem.
+- Every deep page ends with "What you can do", split by time, money, skills, and voice, and honest about which lever is weak for that problem.
 - Each action states why it works (which cause it attacks), what it costs the reader, and how they would know it is working. Generic advice is what people already cannot act on.
 - Name specific organizations, checked for current activity, with links. Re-check named groups when a page is updated; stale recommendations destroy trust.
 - Write for a smart non-expert who cares. Define jargon or drop it.

@@ -12,7 +12,7 @@ The Auckland Unitary Plan (operative 2016) upzoned approximately three-quarters 
 - Rents: peer-reviewed synthetic-control research estimates rents are **23% lower** eight years after reform than they would have been without it; earlier specifications found three-bedroom rents 26–33% below the counterfactual ([Greenaway-McGrevy & So, 2024](https://www.cloud.test.auckland.ac.nz/assets/business/our-research/docs/economic-policy-centre/EPC-WP-016.pdf)).
 - Inflation-adjusted rents in Auckland fell between 2016 and 2022 while rents rose in almost every other New Zealand urban area ([Cityscape 2024](https://www.huduser.gov/portal/periodicals/cityscape/vol26num2/ch20.pdf)).
 
-This is among the strongest causal evidence available that large-scale zoning reform reduces housing costs — modern policy-evaluation methods, not just before/after comparisons.
+This is among the strongest causal evidence available that large-scale zoning reform reduces housing costs, modern policy-evaluation methods, not just before/after comparisons.
 
 ## Why it worked
 
@@ -27,12 +27,12 @@ Scale. Small, targeted upzonings mostly raise the value of the few upzoned lots;
 ## What transfers, what doesn't
 
 - **Transfers:** breadth is the active ingredient. Legalize across the whole market, not in showcase districts.
-- **Doesn't automatically:** amalgamation made breadth politically possible. Fragmented metros (e.g. the GTA, with dozens of municipalities) likely need provincial/state mandates to get equivalent breadth — and mandates can also be used in reverse, as Edmonton's 2026 rollback shows.
+- **Doesn't automatically:** amalgamation made breadth politically possible. Fragmented metros (e.g. the GTA, with dozens of municipalities) likely need provincial/state mandates to get equivalent breadth: and mandates can also be used in reverse, as Edmonton's 2026 rollback shows.
 
 ## Related
 
 - [Housing Affordability in Canada](../problems/economic-structural/housing-affordability/canada.md)
-- [Edmonton blanket rezoning](edmonton-blanket-rezoning.md) — same mechanism, Canadian context, political fragility
+- [Edmonton blanket rezoning](edmonton-blanket-rezoning.md): same mechanism, Canadian context, political fragility
 - [Coordination failure](../causes/coordination-failure.md), [Institutions and incentives](../causes/institutions-and-incentives.md)
 
 ## Linked from

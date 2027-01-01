@@ -45,5 +45,5 @@ Create trusted information infrastructure that helps people verify claims and en
 
 ## Next step
 
-Choose one public-information crisis — election integrity, public health, or climate communication — and build a civic information action plan around it.
+Choose one public-information crisis, election integrity, public health, or climate communication, and build a civic information action plan around it.
 

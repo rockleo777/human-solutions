@@ -13,7 +13,7 @@ Capital-first thinking: a technology showcase funded because federal capital mon
 
 ## What transfers / what doesn't
 - **Transfers:** judge projects by trips served per dollar and network usefulness, not by technology or ribbon-cuttings. A frequent bus grid (see [Houston](houston-bus-redesign.md)) usually beats a short prestige line.
-- **Doesn't transfer:** people movers as such are not doomed — Morgantown's carries ~15,000 passengers a day serving a university with a defined ridership (same Reason source). Defined demand is the difference.
+- **Doesn't transfer:** people movers as such are not doomed: Morgantown's carries ~15,000 passengers a day serving a university with a defined ridership (same Reason source). Defined demand is the difference.
 
 ## Linked from
 
