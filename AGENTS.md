@@ -1,6 +1,6 @@
 # AGENTS.md
 
-How autonomous agents work on this repo. Jeff set this up on 2026-12-31: one issue per day, branch + PR, Jeff or bananamanfrommoon-design merges. Never push to `main` directly, never auto-merge.
+How autonomous agents work on this repo. Jeff set this up on 2026-12-31. Phase 1 (current): discuss in chat first, then implement what was agreed — no scheduled autonomous runs yet. Phase 2 (later, when Jeff says so): one issue per day, branch + PR, Jeff or bananamanfrommoon-design merges. Never push to `main` directly, never auto-merge.
 
 ## The daily loop
 
