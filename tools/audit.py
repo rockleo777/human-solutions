@@ -20,9 +20,11 @@ texts = {p: p.read_text() for p in pages}
 LINK = re.compile(r"\]\(([^)]+)\)")
 
 def rel(p): return str(p.relative_to(ROOT))
+EXEMPT = {"README.md", "AGENTS.md", "GUIDELINES.md"}
 
 # --- internal links resolve + build inbound map ---
 inbound = {p: 0 for p in pages}
+links_to = {p: set() for p in pages}
 for p, t in texts.items():
     for m in LINK.finditer(t):
         link = m.group(1).split("#")[0]
@@ -33,9 +35,19 @@ for p, t in texts.items():
             errors.append(f"{rel(p)}: broken link -> {link}")
         elif target in inbound:
             inbound[target] += 1
+            links_to[p].add(target)
+
+# --- asymmetric links: A links to B, B does not link back ---
+# Index/root pages link out by design; only check content pages.
+for a in pages:
+    if a.parent == ROOT or a.name in EXEMPT: continue
+    missing = [b for b in links_to[a]
+               if b.parent != ROOT and b.name not in EXEMPT and a not in links_to[b]]
+    if missing:
+        names = ", ".join(sorted(rel(b) for b in missing))
+        warnings.append(f"{rel(a)}: links to pages that do not link back: {names}")
 
 # --- orphan pages (not linked from anywhere; root docs exempt) ---
-EXEMPT = {"README.md", "AGENTS.md", "GUIDELINES.md"}
 for p in pages:
     if inbound[p] == 0 and p.name not in EXEMPT and p.parent != ROOT:
         warnings.append(f"{rel(p)}: orphan page (no inbound links)")
