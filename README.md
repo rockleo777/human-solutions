@@ -12,7 +12,7 @@ Most lists of global problems stop at naming them. This project goes two steps f
 - **[Layered Causes](causal-layers.md)** — the 17 recurring causes behind the social and political problems, from in-group loyalty and short-term bias to coordination failure and power asymmetry.
 - **[Solution Pages](solutions.md)** — five focused interventions, each built around a single high-leverage lever.
 - **[Cases](cases.md)** — real implementations, successes and failures, with sourced outcomes.
-- **[What You Can Do](actions.md)** — actions grouped by what you have: 30 minutes, ongoing time, money, skills, voice.
+- **[What You Can Do](actions.md)** — links to the action sections of every deep page.
 
 ## How it's organized
 
@@ -22,7 +22,7 @@ Most lists of global problems stop at naming them. This project goes two steps f
 | [`causes/`](causal-layers.md) | One page per cause layer — why it matters and when it becomes harmful. Problem pages link to the causes that drive them. |
 | [`solutions/`](solutions.md) | Cross-cutting levers: the single goal, why it matters, the main lever, concrete actions, who needs to act, and how to measure success. |
 | [`cases/`](cases.md) | Real implementations, flat folder named `place-topic.md`: what they did, what happened, why, and what transfers. |
-| [`actions.md`](actions.md) | Index of "what you can do" sections from deep pages, grouped by what the reader has. |
+| [`actions.md`](actions.md) | Just links to the "what you can do" section of each deep page. |
 
 A problem starts as one file; when it earns depth (a country page, a sub-topic), it becomes a folder with `index.md` as the general page and sibling files as deep dives — e.g. [Housing in Canada](problems/economic-structural/housing-affordability/canada.md).
 
