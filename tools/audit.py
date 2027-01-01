@@ -15,7 +15,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 STRICT = "--strict" in sys.argv
 errors, warnings = [], []
 
-pages = [p for p in ROOT.rglob("*.md") if ".git" not in p.parts]
+pages = [p for p in ROOT.rglob("*.md") if ".git" not in p.parts and ".github" not in p.parts]
 texts = {p: p.read_text() for p in pages}
 LINK = re.compile(r"\]\(([^)]+)\)")
 
