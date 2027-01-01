@@ -6,9 +6,9 @@
 Caltrain electrified its San Francisco–San Jose corridor, launching full electric service 21 Sep 2024: faster-accelerating trains, peak service every 15–20 minutes, weekend service more than doubled.
 
 ## What happened
-Ridership grew 27.7% in the 12 months to Sep 2026 — the largest increase of any US agency in its size class ([Caltrain](https://www.caltrain.com/news/bay-area-sees-top-ridership-surge-country), Dec 2026). Fiscal 2026 ridership reached about 12.6 million trips, up 37.6% year over year, with weekend ridership roughly 50% above pre-pandemic levels ([San Jose Blog summary of Caltrain reports](https://www.thesanjoseblog.com/2026/12/caltrain-ridership-keeps-climbing-in.html), Dec 2026).
+Ridership grew 27.7% in the 12 months to Sep 2026, the largest increase of any US agency in its size class ([Caltrain](https://www.caltrain.com/news/bay-area-sees-top-ridership-surge-country), Dec 2026). Fiscal 2026 ridership reached about 12.6 million trips, up 37.6% year over year, with weekend ridership roughly 50% above pre-pandemic levels ([San Jose Blog summary of Caltrain reports](https://www.thesanjoseblog.com/2026/12/caltrain-ridership-keeps-climbing-in.html), Dec 2026).
 
-Caveat: this is not a controlled experiment — frequency, fares, gas prices, and general recovery all contribute. The pattern (all-day and weekend growth outpacing commute recovery) is consistent with service quality driving demand.
+Caveat: this is not a controlled experiment, frequency, fares, gas prices, and general recovery all contribute. The pattern (all-day and weekend growth outpacing commute recovery) is consistent with service quality driving demand.
 
 ## Why it worked
 Electrification was used to buy speed and frequency, not just cleaner trains. Service became useful for trips beyond the weekday commute.

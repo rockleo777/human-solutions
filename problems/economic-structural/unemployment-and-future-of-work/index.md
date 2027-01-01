@@ -26,7 +26,7 @@ Job loss and labor-market change from automation, restructuring, and weak demand
 
 ## Deep dives
 
-- [Job Competition in India](india.md) — not mass unemployment, but a scarcity of formal, secure jobs.
+- [Job Competition in India](india.md): not mass unemployment, but a scarcity of formal, secure jobs.
 
 ## Next steps
 

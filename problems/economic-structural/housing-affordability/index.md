@@ -27,7 +27,7 @@ The challenge of providing safe, affordable housing in livable cities.
 
 ## Deep dives
 
-- [Housing Affordability in Canada](canada.md) — causes ranked by evidence, cases, and what you can do.
+- [Housing Affordability in Canada](canada.md): causes ranked by evidence, cases, and what you can do.
 
 ## Next steps
 

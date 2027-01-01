@@ -3,7 +3,7 @@
 *Problem: [Public Transit in the United States](../problems/economic-structural/public-transit/united-states.md). As of Dec 2026.*
 
 ## What they did
-From 5 Jan 2025, vehicles entering Manhattan south of 60th Street pay a congestion toll — $9 for cars at peak times, phased toward $15 by 2031. Revenue is dedicated to MTA transit capital projects.
+From 5 Jan 2025, vehicles entering Manhattan south of 60th Street pay a congestion toll, $9 for cars at peak times, phased toward $15 by 2031. Revenue is dedicated to MTA transit capital projects.
 
 ## What happened
 First year (MTA first-anniversary review, Jan 2026, via [Governor's office](https://www.governor.ny.gov/news/less-traffic-better-transit-its-first-anniversary-governor-hochul-celebrates-transformational)):
@@ -19,7 +19,7 @@ It prices the scarce resource (road space in the densest core) and recycles reve
 
 ## What transfers / what doesn't
 - **Transfers:** pricing + dedicated transit revenue as a pair; either half alone is weaker. Start with a discounted phase-in rate to build legitimacy.
-- **Doesn't transfer directly:** New York already had the continent's best transit alternative. Pricing driving where no alternative exists is a tax on captivity — sequence service improvements first or simultaneously.
+- **Doesn't transfer directly:** New York already had the continent's best transit alternative. Pricing driving where no alternative exists is a tax on captivity: sequence service improvements first or simultaneously.
 
 ## Linked from
 
