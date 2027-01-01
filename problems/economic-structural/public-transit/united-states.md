@@ -68,3 +68,9 @@ Donations to advocacy groups fund the organizing above. Unlike housing, money al
 - Case pages above carry their own sources.
 
 *Related: [Housing in Canada](../housing-affordability/canada.md) · [Public Transit (general)](index.md) · [Cases](../../../cases.md)*
+
+## Linked from
+
+- [Coordination Failure](../../../causes/coordination-failure.md)
+- [Incentive Misalignment](../../../causes/incentive-misalignment.md)
+- [Path Dependence](../../../causes/path-dependence.md)

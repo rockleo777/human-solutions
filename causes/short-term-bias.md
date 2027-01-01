@@ -11,3 +11,7 @@ The tendency to prioritize immediate rewards over long-term outcomes.
 
 - When leaders are rewarded for short-term wins.
 - When long-term costs are easy to ignore.
+
+## Linked from
+
+- [Political Will and Short-Termism](../problems/implementation-challenges/political-will-and-short-termism.md)

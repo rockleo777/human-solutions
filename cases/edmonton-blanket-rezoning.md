@@ -33,3 +33,8 @@ Lesson: reforms that produce visible change create visible opponents. Durability
 - [Housing Affordability in Canada](../problems/economic-structural/housing-affordability/canada.md)
 - [Auckland upzoning](auckland-upzoning.md) — same mechanism, longer track record
 - [Coordination failure](../causes/coordination-failure.md), [Institutions and incentives](../causes/institutions-and-incentives.md)
+
+## Linked from
+
+- [Incentive Misalignment](../causes/incentive-misalignment.md)
+- [Path Dependence](../causes/path-dependence.md)

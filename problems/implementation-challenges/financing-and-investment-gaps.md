@@ -27,3 +27,7 @@ Shortfalls in funding for public goods and long-term transitions.
 ## Next steps
 
 - Identify the largest funding bottlenecks by sector.
+
+## Linked from
+
+- [Sustainable Energy Transition](../energy-resources/sustainable-energy-transition.md)

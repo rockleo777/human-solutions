@@ -18,3 +18,8 @@ Frequency and simplicity: a grid people can use without a schedule, seven days a
 ## What transfers / what doesn't
 - **Transfers:** redesign around frequency within existing budgets; protect weekend service; expect a ridership J-curve and political pain from coverage losses.
 - **Doesn't transfer directly:** Houston's grid and wide arterials suit a bus grid; older street networks may need different geometry.
+
+## Linked from
+
+- [Case: Jacksonville Skyway (failure)](jacksonville-skyway.md)
+- [Path Dependence](../causes/path-dependence.md)

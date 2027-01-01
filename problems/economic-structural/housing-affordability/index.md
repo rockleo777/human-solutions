@@ -32,3 +32,8 @@ The challenge of providing safe, affordable housing in livable cities.
 ## Next steps
 
 - Map the biggest constraints in the most expensive housing markets.
+
+## Linked from
+
+- [Case: Auckland Upzoning](../../../cases/auckland-upzoning.md)
+- [Public Transit](../public-transit/index.md)

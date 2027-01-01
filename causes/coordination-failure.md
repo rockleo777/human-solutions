@@ -24,3 +24,24 @@ People would benefit from cooperating, but no one trusts others to move first.
 - Move the decision up a level: [Auckland's amalgamation](../cases/auckland-upzoning.md) let one council upzone three-quarters of residential land.
 - Make cooperation the default: as-of-right rules instead of case-by-case permission ([Edmonton](../cases/edmonton-blanket-rezoning.md)).
 - Price the externality and recycle revenue to the alternative ([NYC congestion pricing](../cases/new-york-congestion-pricing.md)).
+
+## Linked from
+
+- [Global Economic Instability](../problems/economic-structural/global-economic-instability.md)
+- [Freshwater Management](../problems/energy-resources/freshwater-management.md)
+- [Resource Scarcity and Critical Minerals](../problems/energy-resources/resource-scarcity-and-critical-minerals.md)
+- [Sustainable Energy Transition](../problems/energy-resources/sustainable-energy-transition.md)
+- [Climate Change](../problems/environmental/climate-change.md)
+- [Ocean Acidification](../problems/environmental/ocean-acidification.md)
+- [Water Scarcity and Quality](../problems/environmental/water-scarcity-and-quality.md)
+- [Agricultural Resilience](../problems/food-agriculture/agricultural-resilience.md)
+- [Food Security and Malnutrition](../problems/food-agriculture/food-security-and-malnutrition.md)
+- [Coordination and Global Governance](../problems/implementation-challenges/coordination-and-global-governance.md)
+- [Armed Conflict and War](../problems/security-conflict/armed-conflict-and-war.md)
+- [Cybersecurity and Digital Warfare](../problems/security-conflict/cybersecurity-and-digital-warfare.md)
+- [Nuclear Proliferation and Weapons Risk](../problems/security-conflict/nuclear-proliferation-and-weapons-risk.md)
+- [Terrorism and Organized Crime](../problems/security-conflict/terrorism-and-organized-crime.md)
+- [Migration and Refugee Crises](../problems/social-political/migration-and-refugee-crises.md)
+- [Poverty and Extreme Inequality](../problems/social-political/poverty-and-extreme-inequality.md)
+- [Space Debris and Orbital Sustainability](../problems/technology-existential-risk/space-debris-and-orbital-sustainability.md)
+- [Synthetic Biology and Gene Editing Governance](../problems/technology-existential-risk/synthetic-biology-and-gene-editing-governance.md)

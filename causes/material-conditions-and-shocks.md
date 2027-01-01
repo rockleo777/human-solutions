@@ -11,3 +11,9 @@ Stressors such as poverty, conflict, scarcity, and sudden disruption.
 
 - When scarcity is prolonged.
 - When shocks hit weak systems with little resilience.
+
+## Linked from
+
+- [Food Security and Malnutrition](../problems/food-agriculture/food-security-and-malnutrition.md)
+- [Global Mental Health Crisis](../problems/health-biological-risks/global-mental-health-crisis.md)
+- [Terrorism and Organized Crime](../problems/security-conflict/terrorism-and-organized-crime.md)

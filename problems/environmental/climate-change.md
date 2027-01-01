@@ -35,3 +35,6 @@ Rapid warming of the planet caused by greenhouse gas emissions.
 
 - Map the biggest emissions sources and the highest-leverage reductions.
 
+## Linked from
+
+- [Public Transit](../economic-structural/public-transit/index.md)
