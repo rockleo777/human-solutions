@@ -4,6 +4,8 @@ The actions live in the deep pages, next to their evidence. This page is just li
 
 - [Housing Affordability in Canada — what you can do](problems/economic-structural/housing-affordability/canada.md#what-you-can-do) — voice and local politics are the high-leverage actions; money is honestly the weakest lever here.
 
+- [Public Transit in the United States — what you can do](problems/economic-structural/public-transit/united-states.md#what-you-can-do) — voice at board meetings and budget hearings is the high-leverage action; money is a moderate lever.
+
 ---
 
 *More links appear here as deep pages are written. See [important-problems.md](important-problems.md) for the full map.*
