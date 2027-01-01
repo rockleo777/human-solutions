@@ -27,3 +27,6 @@ Next steps
 
 - [democratic governance and rule of law.md.Replace('.md', '')](../../solutions/democratic-governance-and-rule-of-law.md)
 
+## Linked from
+
+- [Job Competition in India](../economic-structural/unemployment-and-future-of-work/india.md)

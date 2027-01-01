@@ -83,3 +83,4 @@ Full links are inline above. Figures as of Dec 2026; re-check before reusing.
 - [Incentive Misalignment](../../../causes/incentive-misalignment.md)
 - [Public Transit in the United States](../public-transit/united-states.md)
 - [Clean Energy Transition](../../../solutions/clean-energy-transition.md)
+- [Job Competition in India](../unemployment-and-future-of-work/india.md)

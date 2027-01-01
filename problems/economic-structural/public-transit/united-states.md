@@ -74,3 +74,4 @@ Donations to advocacy groups fund the organizing above. Unlike housing, money al
 - [Coordination Failure](../../../causes/coordination-failure.md)
 - [Incentive Misalignment](../../../causes/incentive-misalignment.md)
 - [Path Dependence](../../../causes/path-dependence.md)
+- [Job Competition in India](../unemployment-and-future-of-work/india.md)

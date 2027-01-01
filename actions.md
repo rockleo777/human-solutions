@@ -6,6 +6,8 @@ The actions live in the deep pages, next to their evidence. This page is just li
 
 - [Public Transit in the United States — what you can do](problems/economic-structural/public-transit/united-states.md#what-you-can-do) — voice at board meetings and budget hearings is the high-leverage action; money is a moderate lever.
 
+- [Job Competition in India — what you can do](problems/economic-structural/unemployment-and-future-of-work/india.md#what-you-can-do) — aspirants: know the odds, time-box, build parallel skills; employers: formalize.
+
 ---
 
 *More links appear here as deep pages are written. See [important-problems.md](important-problems.md) for the full map.*
