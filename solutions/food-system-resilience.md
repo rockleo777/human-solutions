@@ -28,13 +28,24 @@ Build a food system that is resilient, diverse, and locally adaptive rather than
 - Nutrition and social protection agencies.
 - Research and public extension institutions.
 
-## Metrics
+## Metrics — where things stand
 
-- Food price volatility.
-- Undernutrition and micronutrient deficiency rates.
-- Yield stability under climate stress.
-- Soil health and water-use efficiency.
-- Share of food supply from diversified, resilient systems.
+*As of Dec 2026, global figures from [SOFI 2026](http://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist) (FAO/IFAD/UNICEF/WFP/WHO):*
+
+- **Hunger: 7.8% of the global population in 2025** (about 645 million people), down for a third straight year from 8.6% in 2022 — progress, but insufficient for the 2030 SDG target.
+- **Moderate or severe food insecurity: 25.8%** (about 2.1 billion people); 56.6% in Africa vs 8.7% in Northern America and Europe.
+- **Healthy-diet affordability is the defining constraint:** a healthy diet cost 4.28 PPP dollars/person/day in 2025, and 2.69 billion people (32.7%) could not afford one.
+- **Acute crises remain severe:** 22.9% of people analyzed across 47 food-crisis countries faced high acute food insecurity in 2025 ([Global Report on Food Crises 2026 via Gallup](https://news.gallup.com/opinion/gallup/713567/global-hunger-food-insecurity-continue-fall)).
+- Still to baseline: yield stability under climate stress, soil health, and water-use efficiency — regional, not global, numbers.
+
+The honest read: the world produces enough calories; hunger is now mostly an affordability, conflict, and distribution problem, concentrated in Africa and crisis zones.
+
+## What you can do
+
+- **Money — unusually direct here:** effective food-security and nutrition charities (e.g. cash transfers, vitamin A, school meals) have strong evidence per dollar. Unlike housing, cheques work.
+- **Voice:** support agricultural research, trade openness for food, and humanitarian funding; oppose export bans during price spikes, which amplify crises.
+- **Ongoing time:** reduce food waste; diet shifts in high-income countries ease land and price pressure.
+- **Skills/career:** agronomy, food logistics, and nutrition are bottleneck capacities in the regions where hunger concentrates.
 
 ## Related problems
 
