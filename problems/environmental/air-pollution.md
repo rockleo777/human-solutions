@@ -1,38 +1,105 @@
 # Air Pollution
 
-Harmful contamination of the air people breathe.
+The air most people breathe is quietly shortening their lives, and the fixes are mostly known. This page sizes the harm, ranks why it persists, and ends with what a reader can actually do. The short version: standards, enforcement, and clean household energy do the heavy lifting; personal footprint choices help at the margin; and protecting your own lungs during smoke events is worth doing while the bigger levers move.
 
-## Problem
+## The problem, sized
 
-- Pollution from transport, power generation, industry, and burning fuels harms health.
+Two reputable global totals exist and they differ, so both are shown. The Health Effects Institute and the Institute for Health Metrics and Evaluation estimate that air pollution contributed to 7.9 million deaths in 2023, about 1 in 8 deaths worldwide, making it the second leading risk factor for early death after high blood pressure, with 86% of those deaths from noncommunicable diseases such as heart disease, stroke, chronic lung disease, lung cancer, diabetes, and dementia ([State of Global Air 2025](https://www.stateofglobalair.org/news-events/2025/new-state-global-air-2025-report-shows-nearly-nine-ten-global-air-pollution-deaths), Health Effects Institute with IHME, 2025). WHO's method gives a lower combined figure of 6.7 million premature deaths a year from ambient (outdoor) and household air pollution together, and estimates that in 2023 some 99% of the world population lived where WHO air quality guideline levels were not met ([WHO ambient air pollution fact sheet](https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health), updated Dec 2026). These are modelled estimates, not counted deaths, and the gap between them is mostly method, not disagreement about whether the harm is enormous.
 
-## Causes
+The burden is not shared evenly. The State of Global Air 2025 report finds the largest impacts in low- and middle-income countries, where exposures are higher and access to health care is more limited ([State of Global Air 2025](https://www.stateofglobalair.org/news-events/2025/new-state-global-air-2025-report-shows-nearly-nine-ten-global-air-pollution-deaths), 2025). Within that total, household air pollution from cooking and heating with solid fuels and kerosene remains a large share, and about two billion people still cook with polluting fuels, roughly a quarter of the world population, with the number lacking clean cooking in sub-Saharan Africa expected to reach one billion by 2027 without stronger action ([Tracking SDG7 press release](https://www.iea.org/news/655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target), IEA and partners, Jun 2026).
 
-- Fossil fuel combustion, biomass burning, and weak emissions controls.
+Rich countries are not exempt, they are just further down the curve. Health Canada estimates that above-background air pollution, meaning the human-caused increment from North American sources, contributes to 15,300 premature deaths per year in Canada, plus 2.7 million asthma symptom days and 35 million acute respiratory symptom days, at a total economic cost of $120 billion in 2016 dollars ([Health Impacts of Air Pollution in Canada, 2021 Report](https://www.canada.ca/en/health-canada/services/publications/healthy-living/health-impacts-air-pollution-2021.html), Health Canada, 2021, using 2014 to 2017 exposure data and the 2016 population). Traffic alone is a meaningful slice of that: Health Canada estimates traffic-related air pollution contributes to 1,200 premature deaths a year in Canada at a socioeconomic cost of $9.5 billion per year ([Traffic-related air pollution](https://www.canada.ca/en/health-canada/services/air-quality/outdoor-pollution-health/traffic-related.html), Health Canada, accessed Jan 2027).
 
-## Likely cause layers
+Wildfire smoke is the fast-growing Canadian exposure on top of that baseline. A Health Canada modelling study of 2019 to 2023 found that long-term average wildfire smoke exposure over 2013 to 2023 was associated with an estimated 1,900 attributable premature deaths per year in Canada, with much higher figures in the worst years ([Matz et al., GeoHealth, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC12852501/)). A separate peer-reviewed estimate of the exceptional 2023 Canadian fire season put chronic smoke deaths at 8,300 in Canada and 82,100 worldwide for that season ([Nature, 2025](https://link.springer.com/article/10.1038/s41586-025-09482-1)). The two studies use different methods and time windows, which is why their numbers differ; both say smoke is now a first-order health exposure in Canada, not an occasional nuisance.
 
-- [Fossil fuel dependence](../energy-resources/fossil-fuel-dependence.md)
-- [Capacity limits](../../causes/capacity-limits.md)
-- [Incentive misalignment](../../causes/incentive-misalignment.md)
+The main pollutant to know is PM2.5: particles 2.5 micrometres or smaller, small enough to pass from the lungs into the bloodstream. WHO's 2021 guideline sets annual average PM2.5 at 5 micrograms per cubic metre, and WHO notes health effects appear at levels below older limits ([WHO Global Air Quality Guidelines Q and A](https://www.who.int/news-room/questions-and-answers/item/who-global-air-quality-guidelines), 2021 guidelines). Nitrogen dioxide (NO2), mostly from vehicles, and ground-level ozone, formed in sunlight from other pollutants, add further harm on top of particles.
 
-## Impacts
+## Popular explanations, taken seriously
 
-- Respiratory disease, cardiovascular harm, and premature death.
+**"It is mostly natural: dust, wildfires, volcanoes."** Partly true and worth sizing. Wildfire smoke is now a major exposure in Canada, as the studies above show, and dust dominates in some regions. But the Canadian baseline of 15,300 premature deaths a year is estimated for above-background, human-caused pollution specifically ([Health Canada, 2021](https://www.canada.ca/en/health-canada/services/publications/healthy-living/health-impacts-air-pollution-2021.html)), and household smoke from cooking fires is a human energy problem, not weather. Natural sources set a floor; they do not explain most of the harm where most people live.
 
-## High-level solutions
+**"It is about personal choices: drive less, buy an electric car, plant trees."** Individual choices move individual exposure and send market signals, and some are worth doing. But the largest documented improvements came from rules that changed every vehicle, plant, or stove at once, not from summing virtuous purchases. London's Ultra Low Emission Zone cut roadside NO2 by an estimated 27% across the city compared with a no-zone scenario by 2024, mainly by changing which vehicles people drove ([London-wide ULEZ One Year Report](https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/environment-and-climate-change-publications/london-wide-ultra-low-emission-zone-one-year-report), Greater London Authority, Mar 2025). See the [London ULEZ case](../../cases/london-ultra-low-emission-zone.md). Trees help with heat and some deposition, but no credible assessment treats urban planting as a substitute for cutting emissions at source.
 
-- Clean energy, cleaner transport, and stronger pollution regulation.
+**"Clean air rules kill jobs and growth."** This is the strongest counter-argument and it deserves a number, not a dismissal. The US Environmental Protection Agency's peer-reviewed assessment of the 1990 Clean Air Act amendments estimated benefits reaching about $2.0 trillion in 2020 against compliance costs of about $65 billion that year, preventing an estimated 230,000 premature deaths in 2020, with central benefits exceeding costs by more than 30 to 1 ([Benefits and Costs of the Clean Air Act 1990 to 2020](https://19january2021snapshot.epa.gov/clean-air-act-overview/benefits-and-costs-clean-air-act-1990-2020-second-prospective-study_.html), EPA, 2011; a projection made in 2011, so treat the exact figures as dated). Costs are real and concentrated in specific industries and workers, which is an argument for transition support and smart design, not evidence that the rules fail a cost-benefit test overall.
 
-## Related solutions
+**"People cook over open fires because they prefer it, or cannot be helped."** Preference and taste are real, and fuel stacking, using a clean stove alongside an open fire, is common, which is why access statistics overstate smoke reduction. But the binding constraints are usually price, reliability, and supply: clean fuels cost money every week, while gathered wood costs time, mostly women's and girls' time. That is why about two billion people still lack clean cooking despite decades of stove programs ([IEA and partners, Jun 2026](https://www.iea.org/news/655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target)). The honest lesson from that history is that handing out improved biomass stoves underperforms; sustained access to clean fuels such as LPG, biogas, ethanol, or electricity is what removes most smoke, and it needs financing and distribution, not just hardware.
 
-- [Clean Energy Transition](../../solutions/clean-energy-transition.md)
+**"Air in rich countries is already clean, so this is solved here."** Cleaner, not clean. Canada still carries the 15,300 premature deaths a year estimated above ([Health Canada, 2021](https://www.canada.ca/en/health-canada/services/publications/healthy-living/health-impacts-air-pollution-2021.html)), and wildfire smoke can push a Canadian city to the worst air in the world for days at a time. The remaining rich-country problem is smaller per person but still large in total, and it is increasingly a smoke-adaptation problem layered on a traffic and heating problem.
 
+## Why it persists: causes ranked
 
-## Next steps
+1. **Combustion is built into energy, transport, heating, and cooking.** This is the root cause. Wherever fuel is burned in engines, boilers, furnaces, and open fires, particles and gases come out, and the people nearest the source breathe the most. It links this page to [fossil fuel dependence](../energy-resources/fossil-fuel-dependence.md) and to the [clean energy transition](../../solutions/clean-energy-transition.md), with one caveat: biomass burning and wildfire smoke pollute without any fossil fuel involved.
+2. **The harm is an externality, so markets underprice it.** The driver, factory, or landlord rarely pays the health cost imposed on neighbours. That is classic [incentive misalignment](../../causes/incentive-misalignment.md), and it is why standards and prices, not exhortation, have produced the big documented gains.
+3. **Standards and enforcement are uneven.** Where rules exist but monitoring is sparse or penalties are weak, emissions stay high. This is a [capacity limits](../../causes/capacity-limits.md) problem as much as a political one: many high-exposure places lack dense monitoring, trained inspectors, and labs, so pollution is literally unmeasured.
+4. **Energy poverty locks in household smoke.** Clean cooking requires ongoing fuel spending and reliable supply chains. Households facing tight budgets rationally choose the fuel they can get today, even knowing the smoke harms them.
+5. **Urban form and transport systems concentrate exposure.** Car-dependent layouts put more exhaust near more lungs, and low-income neighbourhoods are disproportionately near highways and industry. This is where air pollution meets [public transit](../economic-structural/public-transit/index.md) and housing location.
+6. **Smoke crosses borders, so no single jurisdiction owns the problem.** Wildfire smoke, dust, and regional haze travel hundreds of kilometres, which weakens local accountability and argues for regional and national coordination, including on fire management and land use.
+7. **Invisibility.** PM2.5 cannot be seen at typical urban levels and its harms arrive as heart attacks, strokes, and dementia years later, attributed to other causes. Problems people cannot see or trace get less political pressure than problems they can.
 
-- Identify the largest urban and industrial pollution sources.
+## Levers that work, with trade-offs
 
-## Linked from
+**Enforceable standards on vehicles, industry, and power plants.** The strongest track record of any lever: the US Clean Air Act assessment and London's zone both show large health gains from rules that bind everyone at once ([EPA, 2011](https://19january2021snapshot.epa.gov/clean-air-act-overview/benefits-and-costs-clean-air-act-1990-2020-second-prospective-study_.html); [GLA, Mar 2025](https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/environment-and-climate-change-publications/london-wide-ultra-low-emission-zone-one-year-report)). Trade-offs: compliance costs, older-vehicle owners hit hardest unless scrappage or exemptions are funded, and rules can push polluting activity to places with weaker rules.
 
-- [Public Transit](../economic-structural/public-transit/index.md)
+**Clean household energy, financed as a service.** LPG, biogas, ethanol, and electric cooking remove most smoke at the point of use; improved biomass stoves reduce it far less reliably in real kitchens. Trade-offs: LPG is a fossil fuel with supply and price risks, electric cooking needs reliable power and affordable tariffs, and fuel stacking means programs must measure actual use, not stoves distributed.
+
+**Cleaner transport systems, not only cleaner cars.** Frequent transit, safe cycling routes, and land use that shortens trips cut exhaust and also cut congestion and road deaths. Electric vehicles remove tailpipe emissions, which matters most on dense streets, but they do not remove tyre and brake particles, road danger, or sprawl. Treat vehicle electrification and transit as complements, not substitutes.
+
+**Monitoring and public data.** Cheap sensors and open data make the invisible visible and give enforcement and journalism something to work with. Trade-off: low-cost sensors drift and can mislead without calibration, so data quality work matters as much as sensor counts.
+
+**Smoke adaptation where fires are now routine.** Indoor filtration works for particles: a 2025 systematic review of landscape-fire smoke interventions found portable air cleaners reduced indoor PM2.5 by 54% to 92% across studies, with higher-rated HVAC filters also effective ([systematic review, Science of the Total Environment, 2025](https://openresearch-repository.anu.edu.au/entities/publication/560a0319-291d-4dbc-9f73-adec7203c173/full)). Trade-offs: filtration protects indoors only, costs money and electricity, does little for gases, and can become an excuse to neglect fire prevention and emissions. It is adaptation, not a solution.
+
+**Agricultural and waste burning alternatives.** Crop-residue burning and open waste burning are major seasonal sources in parts of Asia and Africa. Alternatives exist, such as machinery access, composting, and waste collection, but they fail when they cost farmers more time or money than burning. The lever is making the clean option the cheap and convenient option.
+
+## Cases
+
+- [London Ultra Low Emission Zone](../../cases/london-ultra-low-emission-zone.md): a citywide vehicle standard that cut roadside NO2 an estimated 27% versus a no-zone scenario by 2024, with real equity costs that scrappage funding only partly offset ([GLA One Year Report, Mar 2025](https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/environment-and-climate-change-publications/london-wide-ultra-low-emission-zone-one-year-report)).
+- China since 2013 is the large-scale proof that fast improvement is possible: particulate pollution fell by about 41% between 2013 and 2022 under strict policy action, adding an estimated 2 years to average life expectancy if sustained, while remaining well above the WHO guideline ([EPIC Air Quality Life Index](https://epic.uchicago.edu/insights/chinas-air-quality-policies-have-swiftly-reduced-pollution-improved-life-expectancy/), University of Chicago, 2024). The trade-offs included heavy state enforcement and industrial restructuring costs that other political systems cannot simply copy.
+
+## What you can do
+
+Honest ordering first: for this problem, **voice is the strongest lever, money is meaningful because clean-air funding is small relative to the harm, time protects your own household and builds local evidence, and personal footprint choices are the weakest lever** even though some are still worth doing.
+
+### Voice
+
+- Show up where the binding decisions are made: municipal council debates on low-emission zones, transit budgets, and truck routes; provincial or state consultations on vehicle and industrial standards; and permit hearings for large emitters near homes and schools. One resident citing local health numbers is often the only health voice in the room. Cost: a few evenings a year. How you know it works: the standard, budget line, or permit condition changes, or does not, in a recorded vote.
+- Defend existing rules when they are challenged. The documented gains came from rules that survived. Ask representatives, in writing, whether they support keeping vehicle and industrial emission standards and funding enforcement and monitoring.
+- Support clean cooking as a budget item, not a charity afterthought: ask national representatives and aid agencies what share of energy-access funding goes to clean cooking fuels and distribution, where the gap is largest ([IEA and partners, Jun 2026](https://www.iea.org/news/655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target)).
+
+### Time
+
+- Protect your household during smoke: keep a well-fitted respirator for outdoor work on smoky days, run a portable HEPA cleaner or a fan with a high-rated filter in the room where you sleep, and check on neighbours with asthma or heart disease. Portable cleaners cut indoor PM2.5 by 54% to 92% in smoke studies ([Science of the Total Environment, 2025](https://openresearch-repository.anu.edu.au/entities/publication/560a0319-291d-4dbc-9f73-adec7203c173/full)). This is self-protection, not system change, and it is still worth doing.
+- Host or maintain a community air sensor if your area is unmonitored, and share the data publicly. Unmeasured pollution is unenforced pollution. Cost: the sensor, power, and occasional calibration checks.
+- Volunteer with a local clean-air, transit, or tenants' group working on a specific decision. Specific beats general: one bus lane, one truck route, one permit.
+
+### Skills
+
+- Data, engineering, health, law, and communications skills are all binding constraints somewhere: sensor calibration and data quality, emissions inventory work, health-impact assessment, environmental law clinics, and explaining local numbers to councils and journalists.
+- If you work in transport, buildings, or industry, the highest-leverage skill use is usually inside your own sector: fleet electrification plans, building retrofits that cut gas heating, and process changes that cut particle emissions at source.
+
+### Money
+
+- Give to organizations that fund monitoring, advocacy, and policy work where exposure is highest. The [Clean Air Fund](https://www.cleanairfund.org/what-we-do/our-grants/) makes grants to NGOs, research organizations, and campaigners cleaning the air where they live, with grants running through 2025 to 2027 listed on its site (checked Jan 2027). Clean-air philanthropy is small compared with the size of the harm, which is exactly why marginal dollars can matter.
+- Fund clean cooking through programs that finance fuel access and distribution and measure actual use, not only stove counts. Ask any program you fund how it handles fuel stacking and what share of households still cook mainly with polluting fuels after a year.
+- At home, spend first where exposure is highest: filtration for the bedroom during smoke season, and, when replacing a furnace, stove, or vehicle anyway, choose the option that does not burn fuel indoors or on your street. Do not let household purchases substitute for the voice actions above; they are complements.
+
+## Related pages
+
+- [Clean Energy Transition](../../solutions/clean-energy-transition.md): the power-sector half of this problem.
+- [Fossil Fuel Dependence](../energy-resources/fossil-fuel-dependence.md): why combustion is locked in.
+- [Public Transit](../economic-structural/public-transit/index.md): the transport system lever.
+- [Incentive Misalignment](../../causes/incentive-misalignment.md) and [Capacity Limits](../../causes/capacity-limits.md): the cause layers behind weak rules and weak enforcement.
+- [London Ultra Low Emission Zone](../../cases/london-ultra-low-emission-zone.md): the case behind the vehicle-standard lever.
+
+## Sources
+
+- Health Effects Institute with IHME and NCD Alliance, [State of Global Air 2025](https://www.stateofglobalair.org/news-events/2025/new-state-global-air-2025-report-shows-nearly-nine-ten-global-air-pollution-deaths), 2025. Modelled estimates for 2023.
+- WHO, [Ambient (outdoor) air pollution fact sheet](https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health), updated Dec 2026; and [Global Air Quality Guidelines Q and A](https://www.who.int/news-room/questions-and-answers/item/who-global-air-quality-guidelines), 2021 guidelines.
+- Health Canada, [Health Impacts of Air Pollution in Canada: 2021 Report](https://www.canada.ca/en/health-canada/services/publications/healthy-living/health-impacts-air-pollution-2021.html), 2021; and [Traffic-related air pollution](https://www.canada.ca/en/health-canada/services/air-quality/outdoor-pollution-health/traffic-related.html), accessed Jan 2027.
+- IEA, IRENA, UN Statistics Division, World Bank and WHO, Tracking SDG7, via [IEA press release, Jun 2026](https://www.iea.org/news/655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target).
+- Matz et al., Health impact analysis of wildfire smoke PM2.5 in Canada 2019 to 2023, [GeoHealth, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC12852501/).
+- Long-range PM2.5 pollution and health impacts from the 2023 Canadian wildfires, [Nature, 2025](https://link.springer.com/article/10.1038/s41586-025-09482-1).
+- US EPA, [Benefits and Costs of the Clean Air Act 1990 to 2020](https://19january2021snapshot.epa.gov/clean-air-act-overview/benefits-and-costs-clean-air-act-1990-2020-second-prospective-study_.html), 2011. A projection, dated; used for the order of magnitude of benefits versus costs.
+- Greater London Authority, [London-wide Ultra Low Emission Zone One Year Report](https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/environment-and-climate-change-publications/london-wide-ultra-low-emission-zone-one-year-report), Mar 2025.
+- University of Chicago EPIC, [China's air quality policies have swiftly reduced pollution, improved life expectancy](https://epic.uchicago.edu/insights/chinas-air-quality-policies-have-swiftly-reduced-pollution-improved-life-expectancy/), 2024.
+- Interventions for reducing exposure to air pollution from landscape fires: a systematic review, [Science of the Total Environment, 2025](https://openresearch-repository.anu.edu.au/entities/publication/560a0319-291d-4dbc-9f73-adec7203c173/full).
+- Clean Air Fund, [grants page](https://www.cleanairfund.org/what-we-do/our-grants/), checked Jan 2027 for current activity.
