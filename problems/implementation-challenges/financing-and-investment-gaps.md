@@ -31,3 +31,4 @@ Shortfalls in funding for public goods and long-term transitions.
 ## Linked from
 
 - [Sustainable Energy Transition](../energy-resources/sustainable-energy-transition.md)
+- [Malaria](../health-biological-risks/malaria.md)
