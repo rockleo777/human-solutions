@@ -49,6 +49,7 @@ Create a permanent surveillance-and-response system that can mobilize quickly be
 
 - [Pandemics And Emerging Infectious Diseases](../problems/health-biological-risks/pandemics-and-emerging-infectious-diseases.md)
 - [Antimicrobial Resistance](../problems/health-biological-risks/antimicrobial-resistance.md)
+- [Antimicrobial Stewardship](antimicrobial-stewardship.md)
 - [Universal Healthcare Access](../problems/health-biological-risks/universal-healthcare-access.md)
 
 
