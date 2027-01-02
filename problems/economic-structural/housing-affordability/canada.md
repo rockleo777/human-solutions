@@ -84,3 +84,4 @@ Full links are inline above. Figures as of Dec 2026; re-check before reusing.
 - [Public Transit in the United States](../public-transit/united-states.md)
 - [Clean Energy Transition](../../../solutions/clean-energy-transition.md)
 - [Job Competition in India](../unemployment-and-future-of-work/india.md)
+- [Elder Care and Long-Term Care in Canada](../../health-biological-risks/elder-care-and-long-term-care/canada.md)

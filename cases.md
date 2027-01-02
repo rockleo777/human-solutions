@@ -15,3 +15,7 @@ A cases folder with only successes is marketing. Failures and rollbacks belong h
 - [Caltrain electrification](cases/caltrain-electrification.md) — speed and frequency bought with electrification; ridership +27.7% in the year to Sep 2026. Problem: [Public Transit in the US](problems/economic-structural/public-transit/united-states.md).
 - [New York City congestion pricing](cases/new-york-congestion-pricing.md) — traffic down 11%, transit up, $550M+ year-one revenue for transit capital. Problem: [Public Transit in the US](problems/economic-structural/public-transit/united-states.md).
 - [Jacksonville Skyway](cases/jacksonville-skyway.md) — failure: $184M people mover, a few thousand riders a day vs 38,000 projected. Problem: [Public Transit in the US](problems/economic-structural/public-transit/united-states.md).
+
+## Elder care
+
+- [Ontario long-term care wait list](cases/ontario-long-term-care-waitlist.md): capital commitments for new and redeveloped spaces meeting a staffing constraint, with the queue still long in a secondary March 2026 reading. Problem: [Elder Care and Long-Term Care in Canada](problems/health-biological-risks/elder-care-and-long-term-care/canada.md).

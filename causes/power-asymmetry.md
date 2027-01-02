@@ -40,3 +40,6 @@ Some actors can impose costs or shape rules far more than others.
 - [Artificial Intelligence Alignment and Safety](../problems/technology-existential-risk/artificial-intelligence-alignment-and-safety.md)
 - [Biotechnology Misuse and Lab Safety](../problems/technology-existential-risk/biotechnology-misuse-and-lab-safety.md)
 - [Synthetic Biology and Gene Editing Governance](../problems/technology-existential-risk/synthetic-biology-and-gene-editing-governance.md)
+- [Elder Care and Long-Term Care](../problems/health-biological-risks/elder-care-and-long-term-care/index.md)
+- [Elder Care and Long-Term Care in Canada](../problems/health-biological-risks/elder-care-and-long-term-care/canada.md)
+- [Ontario Long-Term Care Wait List](../cases/ontario-long-term-care-waitlist.md)
