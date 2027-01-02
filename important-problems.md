@@ -60,6 +60,7 @@ Below are focused pages for each Social & Political problem (lightweight summari
 - [Unemployment and future-of-work disruption](problems/economic-structural/unemployment-and-future-of-work/index.md): Automation, skills gaps, and inequality.
 - [Housing affordability and urban planning](problems/economic-structural/housing-affordability/index.md): Safe, sustainable cities for growing populations.
 - [Public transit](problems/economic-structural/public-transit/index.md): Usable transit where people live; the same zoning machinery as housing.
+- [Childcare costs and access](problems/economic-structural/childcare-costs-and-access/index.md): Affordable care parents can actually find; staffed supply is the binding constraint.
 - [Infrastructure resilience](problems/economic-structural/infrastructure-resilience.md): Aging systems vulnerable to shocks and climate impacts.
 
 ## Technology & Existential Risk
