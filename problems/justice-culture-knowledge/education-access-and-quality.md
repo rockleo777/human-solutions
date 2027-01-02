@@ -36,3 +36,7 @@ Reliable access to learning that builds skills, opportunity, and civic capacity.
 ## Linked from
 
 - [Job Competition in India](../economic-structural/unemployment-and-future-of-work/india.md)
+
+## Related deep pages
+
+- [Lead Poisoning](../health-biological-risks/lead-poisoning.md): lead exposure lowers IQ and attention before schooling starts; prevention is education policy too.

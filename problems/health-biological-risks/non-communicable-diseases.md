@@ -27,3 +27,7 @@ Long-term illnesses such as heart disease, cancer, diabetes, and respiratory dis
 ## Next steps
 
 - Prioritize the modifiable risk factors with the largest burden.
+
+## Related deep pages
+
+- [Lead Poisoning](lead-poisoning.md): a major, preventable contributor to cardiovascular disease that rarely appears in NCD risk lists.
