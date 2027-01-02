@@ -8,6 +8,8 @@ The actions live in the deep pages, next to their evidence. This page is just li
 
 - [Job Competition in India — what you can do](problems/economic-structural/unemployment-and-future-of-work/india.md#what-you-can-do) — aspirants: know the odds, time-box, build parallel skills; employers: formalize.
 
+- [Education access: what you can do](solutions/education-access.md#what-you-can-do): voice (ask for learning numbers, not enrolment numbers) and tutoring time are the strongest levers; money works when aimed at tested packages, not objects.
+
 ---
 
 *More links appear here as deep pages are written. See [important-problems.md](important-problems.md) for the full map.*
