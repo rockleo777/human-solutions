@@ -6,6 +6,7 @@ These pages are intentionally narrow. Each one focuses on one high-leverage inte
 
 - [Clean energy transition](solutions/clean-energy-transition.md): Build a low-carbon power system and phase out fossil lock-in.
 - [Pandemic preparedness](solutions/pandemic-preparedness.md): Create rapid surveillance, testing, and response capacity before the next outbreak.
+- [Antimicrobial stewardship](solutions/antimicrobial-stewardship.md): Prevent infection first, use antimicrobials well, and pay for new antibiotics without rewarding volume.
 - [Food system resilience](solutions/food-system-resilience.md): Stabilize supply chains and improve nutrition without destroying ecosystems.
 - [Information trust and civic technology](solutions/information-trust-and-civic-technology.md): Improve truth, trust, and decision quality in digital public life.
 - [AI safety and evaluation](solutions/ai-safety-and-evaluation.md): Evaluate frontier systems honestly and scale safeguards with capability.

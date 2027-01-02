@@ -26,6 +26,7 @@ The loss of effectiveness of antibiotics and other antimicrobial treatments.
 
 ## Related solutions
 
+- [Antimicrobial Stewardship](../../solutions/antimicrobial-stewardship.md): prevent infection first, use antimicrobials well, and pay for new antibiotics without rewarding volume.
 - [Pandemic Preparedness](../../solutions/pandemic-preparedness.md)
 
 
