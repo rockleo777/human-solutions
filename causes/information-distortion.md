@@ -30,3 +30,4 @@ People act on bad, incomplete, biased, or manipulated information.
 - [Artificial Intelligence Alignment and Safety](../problems/technology-existential-risk/artificial-intelligence-alignment-and-safety.md)
 - [Biotechnology Misuse and Lab Safety](../problems/technology-existential-risk/biotechnology-misuse-and-lab-safety.md)
 - [Unknown Existential Risks](../problems/technology-existential-risk/unknown-existential-risks.md)
+- [Tobacco and Nicotine](../problems/health-biological-risks/tobacco-and-nicotine.md)

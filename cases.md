@@ -15,3 +15,7 @@ A cases folder with only successes is marketing. Failures and rollbacks belong h
 - [Caltrain electrification](cases/caltrain-electrification.md) — speed and frequency bought with electrification; ridership +27.7% in the year to Sep 2026. Problem: [Public Transit in the US](problems/economic-structural/public-transit/united-states.md).
 - [New York City congestion pricing](cases/new-york-congestion-pricing.md) — traffic down 11%, transit up, $550M+ year-one revenue for transit capital. Problem: [Public Transit in the US](problems/economic-structural/public-transit/united-states.md).
 - [Jacksonville Skyway](cases/jacksonville-skyway.md) — failure: $184M people mover, a few thousand riders a day vs 38,000 projected. Problem: [Public Transit in the US](problems/economic-structural/public-transit/united-states.md).
+
+## Tobacco
+
+- [New Zealand smokefree generation repeal](cases/new-zealand-smokefree-generation-repeal.md): failure of durability, not of evidence. The generational ban, retailer reduction, and low-nicotine mandate were repealed in Feb 2024 before taking effect. Problem: [Tobacco and Nicotine](problems/health-biological-risks/tobacco-and-nicotine.md).
