@@ -15,3 +15,5 @@ The tendency to prioritize immediate rewards over long-term outcomes.
 ## Linked from
 
 - [Political Will and Short-Termism](../problems/implementation-challenges/political-will-and-short-termism.md)
+- [Road Deaths and Injuries](../problems/health-biological-risks/road-deaths-and-injuries.md)
+- [Case: British Columbia Speed Limit Increase](../cases/british-columbia-speed-limit-increase.md)
