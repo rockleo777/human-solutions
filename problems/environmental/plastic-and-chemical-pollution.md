@@ -27,3 +27,7 @@ Persistent pollution that accumulates in ecosystems, water, and food chains.
 ## Next steps
 
 - Identify the highest-volume sources and most harmful substances.
+
+## Deep dives
+
+- [Lead Poisoning](../health-biological-risks/lead-poisoning.md): one chemical, sized properly, with the sources and levers that remain after leaded petrol.
