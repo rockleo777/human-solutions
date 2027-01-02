@@ -25,6 +25,10 @@ The widespread burden of mental illness and limited access to support.
 
 - Expand access to care, prevention, and community support.
 
+## Related problems
+
+- [Drug overdose deaths](drug-overdose-deaths.md): dependence, pain, and mental illness overlap; the antidote and treatment levers live there.
+
 ## Next steps
 
 - Identify the biggest access gaps and highest-burden populations.

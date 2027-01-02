@@ -9,6 +9,10 @@ A cases folder with only successes is marketing. Failures and rollbacks belong h
 - [Edmonton blanket rezoning](cases/edmonton-blanket-rezoning.md) — citywide legalization produced record building and no CMHC supply gap; provincial rollback ordered Oct 2026. Problem: [Housing in Canada](problems/economic-structural/housing-affordability/canada.md).
 - [Auckland upzoning](cases/auckland-upzoning.md) — three-quarters of residential land upzoned in 2016; rents an estimated 23% lower than the no-reform counterfactual. Problem: [Housing Affordability](problems/economic-structural/housing-affordability/index.md).
 
+## Drug policy
+
+- [British Columbia decriminalization pilot](cases/british-columbia-decriminalization-pilot.md): possession enforcement fell sharply from 2023, deaths did not measurably move, public-use concerns drove a partial rollback in 2024 and expiry in 2026. Problem: [Drug Overdose Deaths](problems/health-biological-risks/drug-overdose-deaths.md).
+
 ## Public transit
 
 - [Houston bus network redesign](cases/houston-bus-redesign.md) — frequent grid at roughly the same budget; access up sharply, ridership effect contested. Problem: [Public Transit in the US](problems/economic-structural/public-transit/united-states.md).
