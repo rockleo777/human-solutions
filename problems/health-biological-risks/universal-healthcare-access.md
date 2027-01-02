@@ -29,6 +29,10 @@ Reliable, affordable access to quality health services for everyone.
 - [Pandemic Preparedness](../../solutions/pandemic-preparedness.md)
 
 
+## Related problems
+
+- [Elder care and long-term care](elder-care-and-long-term-care/index.md), and the [Canada deep page](elder-care-and-long-term-care/canada.md): care that sits half inside the health system and half outside it, carried largely by unpaid family caregivers.
+
 ## Next steps
 
 - Identify the largest gaps in coverage, workforce, and affordability.
