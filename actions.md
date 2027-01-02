@@ -8,6 +8,8 @@ The actions live in the deep pages, next to their evidence. This page is just li
 
 - [Job Competition in India — what you can do](problems/economic-structural/unemployment-and-future-of-work/india.md#what-you-can-do) — aspirants: know the odds, time-box, build parallel skills; employers: formalize.
 
+- [Water Security: what you can do](solutions/water-security.md#what-you-can-do): voice is the strongest lever for most readers (utility losses, asset renewal, advisories); money helps when it funds verified service; personal conservation is honestly the weakest global lever.
+
 ---
 
 *More links appear here as deep pages are written. See [important-problems.md](important-problems.md) for the full map.*
