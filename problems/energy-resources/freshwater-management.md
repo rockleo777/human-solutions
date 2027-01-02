@@ -27,3 +27,7 @@ The fair and efficient allocation of freshwater resources.
 ## Next steps
 
 - Map basin-level institutions and major water users.
+
+## Related solution
+
+- [Water Security](../../solutions/water-security.md): make safe water and sanitation a maintained service, and keep withdrawals inside what a basin can renew.

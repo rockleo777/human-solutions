@@ -27,3 +27,7 @@ The lack of reliable access to enough safe freshwater.
 ## Next steps
 
 - Map the regions where scarcity and contamination overlap most.
+
+## Related solution
+
+- [Water Security](../../solutions/water-security.md): make safe water and sanitation a maintained service, and keep withdrawals inside what a basin can renew.
