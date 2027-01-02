@@ -27,6 +27,7 @@ This document lists the most pressing global problems humanity needs to solve. T
 - [Global mental health crisis](problems/health-biological-risks/global-mental-health-crisis.md): Rising prevalence and limited access to care.
 - [Non-communicable diseases](problems/health-biological-risks/non-communicable-diseases.md): Lifestyle-driven burdens on health systems.
 - [Universal healthcare access](problems/health-biological-risks/universal-healthcare-access.md): Affordability and quality of care worldwide.
+- [Malaria](problems/health-biological-risks/malaria.md): Preventable child deaths at scale, with proven tools underfunded rather than unknown.
 
 ## Food & Agriculture
 

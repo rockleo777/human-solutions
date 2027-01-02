@@ -11,3 +11,7 @@ The tendency to respond weakly to the scale of a problem unless it is made vivid
 
 - When statistics do not feel emotionally real.
 - When massive problems are treated as background noise.
+
+## Linked from
+
+- [Malaria](../problems/health-biological-risks/malaria.md)
