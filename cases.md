@@ -15,3 +15,7 @@ A cases folder with only successes is marketing. Failures and rollbacks belong h
 - [Caltrain electrification](cases/caltrain-electrification.md) — speed and frequency bought with electrification; ridership +27.7% in the year to Sep 2026. Problem: [Public Transit in the US](problems/economic-structural/public-transit/united-states.md).
 - [New York City congestion pricing](cases/new-york-congestion-pricing.md) — traffic down 11%, transit up, $550M+ year-one revenue for transit capital. Problem: [Public Transit in the US](problems/economic-structural/public-transit/united-states.md).
 - [Jacksonville Skyway](cases/jacksonville-skyway.md) — failure: $184M people mover, a few thousand riders a day vs 38,000 projected. Problem: [Public Transit in the US](problems/economic-structural/public-transit/united-states.md).
+
+## Air quality
+
+- [London Ultra Low Emission Zone](cases/london-ultra-low-emission-zone.md) - citywide vehicle standard; roadside NO2 an estimated 27% lower than a no-zone scenario by 2024, with equity costs scrappage only partly offset. Problem: [Air Pollution](problems/environmental/air-pollution.md).
