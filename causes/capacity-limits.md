@@ -40,3 +40,6 @@ Systems fail because they lack the ability to plan, enforce, deliver, or adapt.
 - [Space Debris and Orbital Sustainability](../problems/technology-existential-risk/space-debris-and-orbital-sustainability.md)
 - [Synthetic Biology and Gene Editing Governance](../problems/technology-existential-risk/synthetic-biology-and-gene-editing-governance.md)
 - [Unknown Existential Risks](../problems/technology-existential-risk/unknown-existential-risks.md)
+- [Childcare Costs and Access](../problems/economic-structural/childcare-costs-and-access/index.md)
+- [Childcare Costs and Access in Canada](../problems/economic-structural/childcare-costs-and-access/canada.md)
+- [Case: Quebec Low-Fee Childcare](../cases/quebec-low-fee-childcare.md)

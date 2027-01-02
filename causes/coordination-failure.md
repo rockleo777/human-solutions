@@ -45,3 +45,6 @@ People would benefit from cooperating, but no one trusts others to move first.
 - [Poverty and Extreme Inequality](../problems/social-political/poverty-and-extreme-inequality.md)
 - [Space Debris and Orbital Sustainability](../problems/technology-existential-risk/space-debris-and-orbital-sustainability.md)
 - [Synthetic Biology and Gene Editing Governance](../problems/technology-existential-risk/synthetic-biology-and-gene-editing-governance.md)
+- [Childcare Costs and Access](../problems/economic-structural/childcare-costs-and-access/index.md)
+- [Childcare Costs and Access in Canada](../problems/economic-structural/childcare-costs-and-access/canada.md)
+- [Case: Quebec Low-Fee Childcare](../cases/quebec-low-fee-childcare.md)
