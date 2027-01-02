@@ -8,6 +8,8 @@ The actions live in the deep pages, next to their evidence. This page is just li
 
 - [Job Competition in India — what you can do](problems/economic-structural/unemployment-and-future-of-work/india.md#what-you-can-do) — aspirants: know the odds, time-box, build parallel skills; employers: formalize.
 
+- [Alcohol Harm: what you can do](problems/health-biological-risks/alcohol-harm.md#what-you-can-do): voice on price and availability is the high-leverage action at scale; time is strongest for a specific person; money is the weakest lever for the total.
+
 ---
 
 *More links appear here as deep pages are written. See [important-problems.md](important-problems.md) for the full map.*
