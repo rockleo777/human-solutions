@@ -25,7 +25,8 @@ Next steps
 
 ## Related solutions
 
-- [democratic governance and rule of law.md.Replace('.md', '')](../../solutions/democratic-governance-and-rule-of-law.md)
+- [Poverty reduction: an income floor people can stand on](../../solutions/poverty-reduction.md): cash floors, graduation programmes, and what a reader can do with voice, time, skills, and money.
+- [Democratic governance and rule of law](../../solutions/democratic-governance-and-rule-of-law.md)
 
 ## Linked from
 
