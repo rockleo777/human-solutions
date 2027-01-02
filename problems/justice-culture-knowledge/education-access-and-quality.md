@@ -26,7 +26,12 @@ Reliable access to learning that builds skills, opportunity, and civic capacity.
 
 ## Related solutions
 
+- [Education Access](../../solutions/education-access.md)
 - [Information Trust And Civic Technology](../../solutions/information-trust-and-civic-technology.md)
+
+## Cases
+
+- [Kenya Tusome early grade reading](../../cases/kenya-tusome-early-grade-reading.md)
 
 
 ## Next steps

@@ -10,6 +10,7 @@ These pages are intentionally narrow. Each one focuses on one high-leverage inte
 - [Information trust and civic technology](solutions/information-trust-and-civic-technology.md): Improve truth, trust, and decision quality in digital public life.
 - [AI safety and evaluation](solutions/ai-safety-and-evaluation.md): Evaluate frontier systems honestly and scale safeguards with capability.
 - [Democratic governance and rule of law](solutions/democratic-governance-and-rule-of-law.md): Make institutions more accountable, capable, and resilient.
+- [Education access](solutions/education-access.md): Get every child into school and teach foundational reading and maths at the level children are actually at.
 
 ## How to use these pages
 
@@ -32,3 +33,4 @@ This structure keeps the work practical: one problem, one lever, one plan.
 - [Food security and malnutrition](problems/food-agriculture/food-security-and-malnutrition.md)
 - [Misinformation and degraded information ecosystems](problems/justice-culture-knowledge/misinformation-and-degraded-information-ecosystems.md)
 - [Governance and corruption](problems/social-political/governance-and-corruption.md)
+- [Education access and quality](problems/justice-culture-knowledge/education-access-and-quality.md)
